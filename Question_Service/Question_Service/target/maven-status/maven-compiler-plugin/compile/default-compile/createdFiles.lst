@@ -1,7 +1,0 @@
-com\Piyush\Question_Service\model\QuestionWrapper.class
-com\Piyush\Question_Service\model\Response.class
-com\Piyush\Question_Service\Controller\QuestionController.class
-com\Piyush\Question_Service\service\QuestionService.class
-com\Piyush\Question_Service\model\Question.class
-com\Piyush\Question_Service\dao\QuestionDao.class
-com\Piyush\Question_Service\QuestionServiceApplication.class
